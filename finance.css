@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1d1d1d;
+}
+
+.testimonials {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.testimonials h1 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #234123;
+  margin-bottom: 50px;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  text-align: left;
+}
+
+.roles {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 250px;
+}
+
+.role {
+  border: 1px solid #ddd;
+  padding: 15px 20px;
+  border-radius: 6px;
+  color: #444;
+}
+
+.role h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.role p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.role.active {
+  background: #234123;
+  color: white;
+}
+
+.role.active p {
+  color: #cce5cc;
+}
+
+.quote {
+  max-width: 500px;
+}
+
+.message {
+  font-size: 20px;
+  font-style: italic;
+  color: #234123;
+  margin-bottom: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.profile span {
+  font-size: 14px;
+  color: #444;
+}
+
+.preview-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.preview-btn button {
+  background: #1d1d1d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.preview-btn .icon {
+  font-size: 18px;
+}
+
+.back-btn {
+  position: absolute;
+  top: 70px;
+  left: 20px;
+}
+
+.back-btn a {
+  text-decoration: none;
+  color: #234123;
+  font-size: 14px;
+  font-weight: 500;
+  background: #e6f5eb;
+  padding: 12px 24px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.back-btn a:hover {
+  background: #c9f4d9;
+}
